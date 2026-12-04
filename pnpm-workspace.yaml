@@ -14,7 +14,7 @@ catalogs:
     '@jest/types': ^30.0.5
     jest: ^30.0.5
   codebase:
-    turbo: ^2.5.6
+    turbo: ^2.9.14
 
 onlyBuiltDependencies:
   - core-js
